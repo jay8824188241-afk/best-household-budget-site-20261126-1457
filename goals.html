@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Household Budget — Savings Goals</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="goals">
+<header class="site"><h1>🏠 Household <span>Budget</span></h1><nav class="main"><a href="index.html">Dashboard</a><a href="planner.html">Budget Planner</a><a href="transactions.html">Transactions</a><a class="active" href="goals.html">Savings Goals</a><a href="calculator.html">Calculator</a><a href="reports.html">Monthly Reports</a></nav></header>
+<main>
+<h2>Savings Goals</h2>
+<p class="sub">Four goals, $13,820 saved of $25,400 total (54%). Add money to a goal or create a new one — everything is saved in your browser.</p>
+<p id="goalMsg" class="pos" role="status"></p>
+<div id="goalList" class="two"></div>
+<div class="card"><h3>Create a new goal</h3>
+<form id="addGoal" class="inline">
+<div><label>Goal name<input type="text" name="name" placeholder="e.g. New washing machine" required></label></div>
+<div><label>Target amount ($)<input type="number" name="target" min="1" step="10" placeholder="1000" required></label></div>
+<div><label>Already saved ($)<input type="number" name="saved" min="0" step="10" value="0"></label></div>
+<div><label>Note<input type="text" name="note" placeholder="e.g. Buy before winter"></label></div>
+<button type="submit">Create goal</button>
+</form></div>
+<p><a href="calculator.html">Work out how much to save each month →</a></p>
+</main>
+<footer>Household Budget — static site, runs offline.</footer>
+<script src="app.js"></script></body></html>

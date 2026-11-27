@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Household Budget — Dashboard</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="dashboard">
+<header class="site"><h1>🏠 Household <span>Budget</span></h1><nav class="main"><a class="active" href="index.html">Dashboard</a><a href="planner.html">Budget Planner</a><a href="transactions.html">Transactions</a><a href="goals.html">Savings Goals</a><a href="calculator.html">Calculator</a><a href="reports.html">Monthly Reports</a></nav></header>
+<main>
+<h2>Dashboard — <span data-month-label>November 2026</span></h2>
+<p class="sub">Your household at a glance. Demo household: Alex &amp; Sam, two incomes, one apartment, November 2026. <span class="badge">All figures are real demo data</span></p>
+<label for="monthSelect">Month</label>
+<select id="monthSelect"><option value="2026-06">June 2026</option><option value="2026-07">July 2026</option><option value="2026-08">August 2026</option><option value="2026-09">September 2026</option><option value="2026-10">October 2026</option><option value="2026-11" selected>November 2026</option></select>
+<div class="grid">
+<div class="card"><div class="label">Income</div><div class="big pos" id="sumIncome">$6,850</div><div class="muted">Salaries $6,650 + freelance $200</div></div>
+<div class="card"><div class="label">Spent</div><div class="big" id="sumSpent">$4,792</div><div class="muted" id="sumRate">70% of income</div></div>
+<div class="card"><div class="label">Left over</div><div class="big pos" id="sumLeft">$2,058</div><div class="muted">Available to save or carry over</div></div>
+<div class="card"><div class="label">Savings rate</div><div class="big" id="saveRate">13%</div><div class="muted">$900 transferred to savings</div></div>
+</div>
+<div class="two">
+<div class="card"><h3>Spending by category</h3><div id="donut"></div><div id="legend"></div></div>
+<div class="card"><h3>Recent transactions</h3><table><thead><tr><th>Date</th><th>Description</th><th>Category</th><th>Amount</th></tr></thead><tbody id="recentTx"></tbody></table><p><a href="transactions.html">See all transactions →</a></p><h3>Quick links</h3><p><a class="btn" href="planner.html">Plan this month's budget</a> <a class="btn secondary" href="goals.html">Check savings goals</a> <a class="btn secondary" href="calculator.html">Open the calculator</a></p><p><button class="secondary" id="resetDemo">Reset demo data</button></p></div>
+</div>
+</main>
+<footer>Household Budget — a static site that runs offline in your browser. Your edits are saved only in your browser (localStorage). No accounts, no network, no tracking.</footer>
+<script src="app.js"></script></body></html>

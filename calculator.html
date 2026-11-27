@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Household Budget — Calculator</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="calculator">
+<header class="site"><h1>🏠 Household <span>Budget</span></h1><nav class="main"><a href="index.html">Dashboard</a><a href="planner.html">Budget Planner</a><a href="transactions.html">Transactions</a><a href="goals.html">Savings Goals</a><a class="active" href="calculator.html">Calculator</a><a href="reports.html">Monthly Reports</a></nav></header>
+<main>
+<h2>Budget Calculator</h2>
+<p class="sub">Two working calculators: the 50/30/20 split for any monthly income, and a savings-goal planner.</p>
+<div class="two">
+<div class="card"><h3>50 / 30 / 20 rule</h3>
+<form id="calcForm"><label>Monthly take-home income ($)<input type="number" id="calcIncome" min="0" step="50" value="6850"></label></form>
+<div class="row"><span>Needs (50%) — rent, bills, food</span><strong id="cNeeds">$3,425</strong></div>
+<div class="row"><span>Wants (30%) — dining, fun</span><strong id="cWants">$2,055</strong></div>
+<div class="row"><span>Savings (20%) — goals, emergency</span><strong id="cSave">$1,370</strong></div>
+<p class="muted">Our demo household spends $4,792 of $6,850 (70%) — inside the 50% needs + 30% wants envelope, with $900 (13%) going to savings.</p></div>
+<div class="card"><h3>How much to save each month?</h3>
+<form id="goalCalc"><label>Goal target ($)<input type="number" id="gcTarget" min="0" step="50" value="2400"></label><label>Already saved ($)<input type="number" id="gcCurrent" min="0" step="50" value="1620"></label><label>Months to reach it<input type="number" id="gcMonths" min="1" step="1" value="4"></label></form>
+<p><strong id="gcResult">Save $195 per month for 4 months to reach $2,400.</strong></p>
+<p class="muted">Example shown: the Japan vacation goal — $1,620 saved of $2,400, with 4 months to go.</p></div>
+</div>
+</main>
+<footer>Household Budget — static site, runs offline.</footer>
+<script src="app.js"></script></body></html>
